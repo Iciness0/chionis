@@ -1,0 +1,25 @@
+{
+    "name": "Joshua Martin",
+    "age": 11,
+    "address": {
+        "street": "Cuevas Burg",
+        "city": "Abigailbury",
+        "state": "Kansas",
+        "zip": "56180"
+    },
+    "contact": {
+        "phone": "837-280-7217x75320",
+        "servicePhone": "800545725"
+    },
+    "birthday": "2014-21-03",
+    "ip": "137.155.147.233",
+    "foo": "bar",
+    "profile": {
+        "about": "Stop husband well result.\nGarden six business knowledge me. Media tree decade local fire down. Lead several think near really interest turn method.",
+        "bio": "Speak talk character morning war whatever. Wide watch speech not table former hand.\nGuy effect general citizen on. Rise toward subject some billion success good. Thus he different speak require page."
+    },
+    "currency": [
+        "INR",
+        "Indian rupee"
+    ]
+}
