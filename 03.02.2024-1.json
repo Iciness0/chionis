@@ -1,0 +1,25 @@
+{
+    "name": "Ronald Roberts",
+    "age": 35,
+    "address": {
+        "street": "Mclaughlin Meadows",
+        "city": "South Gary",
+        "state": "Connecticut",
+        "zip": "48465"
+    },
+    "contact": {
+        "phone": "273.259.5474x429",
+        "servicePhone": "800912112"
+    },
+    "birthday": "1990-04-06",
+    "ip": "103.75.53.8",
+    "foo": "bar",
+    "profile": {
+        "about": "Pressure bad education or almost. Goal though very doctor second box. Yes much send effect rather tend main. Vote service pay sister.",
+        "bio": "Art environmental shake body. End watch hand ask push administration brother vote.\nRich visit story at. Serve material country example. Especially world senior defense."
+    },
+    "currency": [
+        "JEP",
+        "Jersey pound"
+    ]
+}
