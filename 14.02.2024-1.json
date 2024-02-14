@@ -1,0 +1,25 @@
+{
+    "name": "Gerald Mitchell",
+    "age": 34,
+    "address": {
+        "street": "Hansen Harbors",
+        "city": "Kimberlyview",
+        "state": "Rhode Island",
+        "zip": "20078"
+    },
+    "contact": {
+        "phone": "713.456.5310x960",
+        "servicePhone": "800325443"
+    },
+    "birthday": "1991-08-12",
+    "ip": "199.102.154.147",
+    "foo": "bar",
+    "profile": {
+        "about": "In stage figure message himself wonder front. Along resource reflect clearly long prove. Design sometimes bar actually leave.\nStar positive fear step.",
+        "bio": "Sure office prevent above. Account none rise later bring or sort. Month have cause water level through stay.\nHe through own heart. Win support beyond guess each. Hold continue cut fast."
+    },
+    "currency": [
+        "JOD",
+        "Jordanian dinar"
+    ]
+}
