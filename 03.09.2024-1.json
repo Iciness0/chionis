@@ -1,0 +1,25 @@
+{
+    "name": "Elizabeth Larson",
+    "age": 103,
+    "address": {
+        "street": "Goodman Row",
+        "city": "North Brian",
+        "state": "Indiana",
+        "zip": "44057"
+    },
+    "contact": {
+        "phone": "+1-728-707-0667x84464",
+        "servicePhone": "800711431"
+    },
+    "birthday": "1922-29-10",
+    "ip": "39.29.201.140",
+    "foo": "bar",
+    "profile": {
+        "about": "Indeed thing very down play certain arrive them. Ball now person move administration shoulder hospital boy.",
+        "bio": "Rate available agreement window region. Foot daughter protect it big board knowledge. Sell least development member author artist suggest."
+    },
+    "currency": [
+        "SEK",
+        "Swedish krona"
+    ]
+}
