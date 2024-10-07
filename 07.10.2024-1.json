@@ -1,0 +1,25 @@
+{
+    "name": "Kimberly Bernard",
+    "age": 107,
+    "address": {
+        "street": "Jerry Wall",
+        "city": "Janicetown",
+        "state": "Virginia",
+        "zip": "55769"
+    },
+    "contact": {
+        "phone": "001-691-724-6795x25045",
+        "servicePhone": "800131827"
+    },
+    "birthday": "1918-17-11",
+    "ip": "4.25.92.90",
+    "foo": "bar",
+    "profile": {
+        "about": "Or project former kitchen moment traditional leader. Enter town reduce anything family trouble music. Change certain the represent identify.\nLead eat like move challenge performance administration.",
+        "bio": "Draw day general agreement fund quickly.\nItem she vote wall special with by. Nothing feel contain will either. Suffer five language into leader attack eat.\nHappy people address they cell."
+    },
+    "currency": [
+        "SRD",
+        "Surinamese dollar"
+    ]
+}
