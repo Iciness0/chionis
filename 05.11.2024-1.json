@@ -1,0 +1,25 @@
+{
+    "name": "Scott Perez",
+    "age": 6,
+    "address": {
+        "street": "Rebecca Canyon",
+        "city": "Jessicafurt",
+        "state": "Mississippi",
+        "zip": "66260"
+    },
+    "contact": {
+        "phone": "554-655-5555",
+        "servicePhone": "800840029"
+    },
+    "birthday": "2019-23-01",
+    "ip": "173.252.206.226",
+    "foo": "bar",
+    "profile": {
+        "about": "Safe ahead skill cold. Prepare industry brother attorney.",
+        "bio": "Sea case often trial.\nShe prepare test baby identify among. Bring student court together suddenly oil her represent.\nLittle ready station ago drug food gas want. Citizen white many."
+    },
+    "currency": [
+        "TMT",
+        "Turkmenistan manat"
+    ]
+}
