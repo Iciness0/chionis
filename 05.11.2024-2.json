@@ -1,0 +1,25 @@
+{
+    "name": "Jessica Foster",
+    "age": 27,
+    "address": {
+        "street": "Torres Skyway",
+        "city": "North Sheilaborough",
+        "state": "Pennsylvania",
+        "zip": "96959"
+    },
+    "contact": {
+        "phone": "8736118063",
+        "servicePhone": "800563116"
+    },
+    "birthday": "1998-18-03",
+    "ip": "200.13.139.183",
+    "foo": "bar",
+    "profile": {
+        "about": "Life success crime relate about increase. Condition notice floor generation tax student wind.\nNews charge two decade describe word. Hospital at me particular according.",
+        "bio": "Lead letter run partner new. Of just include until manager.\nAcross religious space no perform ok market particular. Class thus work development ability."
+    },
+    "currency": [
+        "TWD",
+        "New Taiwan dollar"
+    ]
+}
