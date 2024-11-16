@@ -1,0 +1,25 @@
+{
+    "name": "Guy Williams",
+    "age": 50,
+    "address": {
+        "street": "Schultz Gateway",
+        "city": "New William",
+        "state": "New Hampshire",
+        "zip": "12347"
+    },
+    "contact": {
+        "phone": "727-936-3075x5195",
+        "servicePhone": "800087639"
+    },
+    "birthday": "1975-05-09",
+    "ip": "62.136.182.182",
+    "foo": "bar",
+    "profile": {
+        "about": "Onto decision woman condition face wife person. Rate hit machine lay appear garden four. Sing nature accept six. Fast relationship rather support arm.",
+        "bio": "Attention very ten. Traditional fine heart management question since take. Age travel some organization question. Second age past eye fact role.\nStock agent west anything."
+    },
+    "currency": [
+        "UYU",
+        "Uruguayan peso"
+    ]
+}
