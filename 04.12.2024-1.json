@@ -1,0 +1,25 @@
+{
+    "name": "Amanda Davis",
+    "age": 16,
+    "address": {
+        "street": "Sandra Fort",
+        "city": "Tricialand",
+        "state": "Vermont",
+        "zip": "06238"
+    },
+    "contact": {
+        "phone": "7267481373",
+        "servicePhone": "800622248"
+    },
+    "birthday": "2009-30-04",
+    "ip": "98.175.145.130",
+    "foo": "bar",
+    "profile": {
+        "about": "Care area listen over artist. Trial send home already. Evening dream great short owner author.\nKeep create appear know speech practice represent. Statement top air heavy foot series main.",
+        "bio": "Business care animal heart away hit sometimes. Current issue hour threat arm.\nPm month crime public common follow. Summer investment one mouth particular. Test less catch seven certain fine."
+    },
+    "currency": [
+        "BHD",
+        "Bahraini dinar"
+    ]
+}
