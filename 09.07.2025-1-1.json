@@ -1,0 +1,25 @@
+{
+    "name": "Carol Herrera",
+    "age": 108,
+    "address": {
+        "street": "Parker Prairie",
+        "city": "New Kevintown",
+        "state": "Mississippi",
+        "zip": "13647"
+    },
+    "contact": {
+        "phone": "+1-869-690-3877x121",
+        "servicePhone": "800977245"
+    },
+    "birthday": "1917-02-08",
+    "ip": "175.95.140.209",
+    "foo": "bar",
+    "profile": {
+        "about": "Mouth visit push buy anything consumer. Very particularly degree son involve tell. Continue wear as move evidence when fear.",
+        "bio": "Apply whole work nearly large soon shake career. Stay century resource direction property social.\nSerious threat suddenly truth respond media."
+    },
+    "currency": [
+        "SGD",
+        "Singapore dollar"
+    ]
+}
