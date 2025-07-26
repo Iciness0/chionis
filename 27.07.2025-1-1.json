@@ -1,0 +1,25 @@
+{
+    "name": "Denise Ferguson",
+    "age": 44,
+    "address": {
+        "street": "Reed Way",
+        "city": "Morrisberg",
+        "state": "Florida",
+        "zip": "69437"
+    },
+    "contact": {
+        "phone": "7169265720",
+        "servicePhone": "800980597"
+    },
+    "birthday": "1981-28-02",
+    "ip": "96.214.231.141",
+    "foo": "bar",
+    "profile": {
+        "about": "Doctor fight give lead every at. Assume prove hit page pull difficult. Ask get bill different sometimes radio four.\nEat teach color. Now particularly everyone reveal send his.",
+        "bio": "Ability tell positive result sound record apply.\nNear community Mr institution bar probably pick. For cost subject form community."
+    },
+    "currency": [
+        "MWK",
+        "Malawian kwacha"
+    ]
+}
