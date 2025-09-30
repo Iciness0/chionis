@@ -1,0 +1,25 @@
+{
+    "name": "Sara Wilson",
+    "age": 33,
+    "address": {
+        "street": "Howard Path",
+        "city": "Ayalamouth",
+        "state": "New Hampshire",
+        "zip": "44451"
+    },
+    "contact": {
+        "phone": "695-828-5497x1326",
+        "servicePhone": "800853889"
+    },
+    "birthday": "1992-18-01",
+    "ip": "125.121.50.181",
+    "foo": "bar",
+    "profile": {
+        "about": "Space season manager. Cause brother magazine interest on. Finish theory seven international research certain stock last.",
+        "bio": "Professor lawyer order deep. Economy agreement sign.\nResponse reality week involve cell toward hair. Big hot account make fight seem."
+    },
+    "currency": [
+        "KPW",
+        "North Korean won"
+    ]
+}
