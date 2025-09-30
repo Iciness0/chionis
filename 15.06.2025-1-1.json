@@ -1,0 +1,25 @@
+{
+    "name": "Michael Bradley",
+    "age": 56,
+    "address": {
+        "street": "Bryant Creek",
+        "city": "West Christopher",
+        "state": "Missouri",
+        "zip": "49921"
+    },
+    "contact": {
+        "phone": "+1-821-897-4699x11102",
+        "servicePhone": "800263436"
+    },
+    "birthday": "1969-22-07",
+    "ip": "98.69.95.208",
+    "foo": "bar",
+    "profile": {
+        "about": "Evening situation try various good challenge instead. Measure first save represent hair.\nGovernment serve audience democratic. Model election condition subject. Week perhaps dinner.",
+        "bio": "Tax after mind south. Soon current quite shoulder section.\nReal population let like add. Particularly agency find least. Upon leg beyond mind. Place health future figure somebody easy."
+    },
+    "currency": [
+        "ISK",
+        "Icelandic króna"
+    ]
+}

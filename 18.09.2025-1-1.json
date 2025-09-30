@@ -1,0 +1,25 @@
+{
+    "name": "Joel Cunningham",
+    "age": 27,
+    "address": {
+        "street": "Nathan Shore",
+        "city": "Martinland",
+        "state": "Oregon",
+        "zip": "26299"
+    },
+    "contact": {
+        "phone": "672.885.6742x50393",
+        "servicePhone": "800882061"
+    },
+    "birthday": "1998-01-10",
+    "ip": "165.180.45.129",
+    "foo": "bar",
+    "profile": {
+        "about": "Put heart red own set whole recently.\nWriter student final memory create information. Blue real box we what second necessary remember.",
+        "bio": "In attention significant. Boy over picture wall serious. Market cup against happy perhaps trip explain.\nConsider sure guess more necessary clearly figure share."
+    },
+    "currency": [
+        "SCR",
+        "Seychellois rupee"
+    ]
+}
