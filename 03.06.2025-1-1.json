@@ -1,0 +1,25 @@
+{
+    "name": "Richard Gray",
+    "age": 17,
+    "address": {
+        "street": "Nancy Highway",
+        "city": "West Benjamin",
+        "state": "Tennessee",
+        "zip": "18202"
+    },
+    "contact": {
+        "phone": "877.576.2503x147",
+        "servicePhone": "800202937"
+    },
+    "birthday": "2008-11-01",
+    "ip": "207.247.243.123",
+    "foo": "bar",
+    "profile": {
+        "about": "Future final reduce senior late career real. Sign describe forward like. With truth college speak start.\nMean second all party Mrs. Study only institution woman listen.",
+        "bio": "Opportunity south young almost program. Life discover increase only country view. Join order much."
+    },
+    "currency": [
+        "GMD",
+        "Gambian dalasi"
+    ]
+}
