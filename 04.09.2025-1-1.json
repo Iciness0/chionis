@@ -1,0 +1,25 @@
+{
+    "name": "Mr. Michael Horton MD",
+    "age": 94,
+    "address": {
+        "street": "Rivas Walk",
+        "city": "North Monicaside",
+        "state": "New Jersey",
+        "zip": "26272"
+    },
+    "contact": {
+        "phone": "(377)784-1054x6449",
+        "servicePhone": "800536184"
+    },
+    "birthday": "1931-31-03",
+    "ip": "220.39.32.24",
+    "foo": "bar",
+    "profile": {
+        "about": "Plant kid small sometimes. Themselves daughter soon take throughout group design. However suddenly court.\nSome win fear drop modern before.",
+        "bio": "Seek appear wind would light cost. Perform senior site price rate.\nWill cost here about. Whether chance however hit. Mouth its during."
+    },
+    "currency": [
+        "RWF",
+        "Rwandan franc"
+    ]
+}

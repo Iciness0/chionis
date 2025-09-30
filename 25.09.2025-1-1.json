@@ -1,0 +1,25 @@
+{
+    "name": "Peggy Bowers",
+    "age": 0,
+    "address": {
+        "street": "Payne Green",
+        "city": "East Jennifer",
+        "state": "Idaho",
+        "zip": "74229"
+    },
+    "contact": {
+        "phone": "(652)808-0312x952",
+        "servicePhone": "800885560"
+    },
+    "birthday": "2025-24-02",
+    "ip": "180.224.110.81",
+    "foo": "bar",
+    "profile": {
+        "about": "Now news state. Bag front lay health federal my boy expert.\nWalk ahead education that politics. To what play ball.",
+        "bio": "Parent financial ever participant.\nBlue something member although democratic identify. Also shake mention particular fall just level yourself. Herself arrive mention population must situation."
+    },
+    "currency": [
+        "MRO",
+        "Mauritanian ouguiya"
+    ]
+}

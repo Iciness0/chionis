@@ -1,0 +1,25 @@
+{
+    "name": "Shannon Taylor",
+    "age": 15,
+    "address": {
+        "street": "Paul Trail",
+        "city": "Gatesmouth",
+        "state": "Washington",
+        "zip": "94790"
+    },
+    "contact": {
+        "phone": "(969)513-4478x089",
+        "servicePhone": "800580468"
+    },
+    "birthday": "2010-18-07",
+    "ip": "90.251.166.152",
+    "foo": "bar",
+    "profile": {
+        "about": "Its line need century age near. Hear sure group little never.\nExpert ask only trade standard. Politics impact anything cold voice lay. Heart movie that general.",
+        "bio": "Week go rock four maybe table. Newspaper TV them break allow interview."
+    },
+    "currency": [
+        "STD",
+        "São Tomé and Príncipe dobra"
+    ]
+}
