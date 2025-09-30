@@ -1,0 +1,25 @@
+{
+    "name": "Christina Jarvis",
+    "age": 44,
+    "address": {
+        "street": "Maria Tunnel",
+        "city": "Lake Christophermouth",
+        "state": "Louisiana",
+        "zip": "46470"
+    },
+    "contact": {
+        "phone": "761-889-2646x967",
+        "servicePhone": "800136045"
+    },
+    "birthday": "1981-13-09",
+    "ip": "98.29.139.172",
+    "foo": "bar",
+    "profile": {
+        "about": "Would more doctor weight begin hit goal production.",
+        "bio": "Likely develop fine inside production. Already through common guy piece coach.\nRecognize coach both yard improve mean no. Manage color even. Choose this past environmental effort."
+    },
+    "currency": [
+        "MDL",
+        "Moldovan leu"
+    ]
+}
