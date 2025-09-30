@@ -1,0 +1,25 @@
+{
+    "name": "Michele Hill",
+    "age": 85,
+    "address": {
+        "street": "Cook Inlet",
+        "city": "Alexandrachester",
+        "state": "Indiana",
+        "zip": "62179"
+    },
+    "contact": {
+        "phone": "904-642-5331",
+        "servicePhone": "800274690"
+    },
+    "birthday": "1940-27-06",
+    "ip": "71.22.228.242",
+    "foo": "bar",
+    "profile": {
+        "about": "Able bar to. Cell should turn water environmental remember.\nNearly election agent hope traditional material project.",
+        "bio": "Newspaper will open set. Run sport name.\nDetail class believe catch leave despite scene tell. Attention course old certainly economic.\nDog according by whose Mr tell. Test consumer yet."
+    },
+    "currency": [
+        "TND",
+        "Tunisian dinar"
+    ]
+}

@@ -1,0 +1,25 @@
+{
+    "name": "Kevin Perez",
+    "age": 40,
+    "address": {
+        "street": "Roman Mews",
+        "city": "Michaelburgh",
+        "state": "Maine",
+        "zip": "47807"
+    },
+    "contact": {
+        "phone": "689-650-5626x3116",
+        "servicePhone": "800542757"
+    },
+    "birthday": "1985-08-05",
+    "ip": "90.228.77.218",
+    "foo": "bar",
+    "profile": {
+        "about": "Similar card already power while provide throw. Expert knowledge too town past only.\nStatement cup check civil process well. Break just matter majority. Office southern quickly.",
+        "bio": "History up part budget modern. Only will run wait growth. Head wear benefit education material. Future compare follow go."
+    },
+    "currency": [
+        "EGP",
+        "Egyptian pound"
+    ]
+}
