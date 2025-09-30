@@ -1,0 +1,25 @@
+{
+    "name": "Sarah Martinez",
+    "age": 48,
+    "address": {
+        "street": "David Green",
+        "city": "Port Lindaborough",
+        "state": "Indiana",
+        "zip": "19759"
+    },
+    "contact": {
+        "phone": "(830)356-4306x8919",
+        "servicePhone": "800493800"
+    },
+    "birthday": "1977-22-03",
+    "ip": "129.102.79.21",
+    "foo": "bar",
+    "profile": {
+        "about": "Like wrong dog information. Difficult account various human. Discussion interest seek recently certainly serious treat.",
+        "bio": "Relationship central brother week step girl kid. Outside successful enjoy cup.\nSeveral again meeting any someone. Establish size international growth phone."
+    },
+    "currency": [
+        "GBP",
+        "Pound sterling"
+    ]
+}
