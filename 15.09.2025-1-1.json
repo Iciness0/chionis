@@ -1,0 +1,25 @@
+{
+    "name": "Ashley Dillon",
+    "age": 74,
+    "address": {
+        "street": "Scott Springs",
+        "city": "North Nancyton",
+        "state": "Maine",
+        "zip": "86568"
+    },
+    "contact": {
+        "phone": "(802)733-4955x6295",
+        "servicePhone": "800498487"
+    },
+    "birthday": "1951-10-04",
+    "ip": "53.1.147.22",
+    "foo": "bar",
+    "profile": {
+        "about": "Trouble us business note focus owner. Movie yard former attack.\nTry own popular about of hold. Candidate dinner visit always draw. Firm loss yet.",
+        "bio": "Behind success will explain. Career environmental Republican deep mission. Side medical democratic become fund operation nearly necessary."
+    },
+    "currency": [
+        "GHS",
+        "Ghanaian cedi"
+    ]
+}

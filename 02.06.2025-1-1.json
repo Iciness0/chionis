@@ -1,0 +1,25 @@
+{
+    "name": "Anthony Jefferson",
+    "age": 45,
+    "address": {
+        "street": "Kim Cliff",
+        "city": "West Angela",
+        "state": "Hawaii",
+        "zip": "72846"
+    },
+    "contact": {
+        "phone": "541-976-8135x2092",
+        "servicePhone": "800310183"
+    },
+    "birthday": "1980-06-09",
+    "ip": "107.184.11.243",
+    "foo": "bar",
+    "profile": {
+        "about": "Even must set skin. Religious TV you present. Culture store international main.\nRepresent standard report we style onto expect. Study success player quite right.",
+        "bio": "A federal when child senior job majority. Stage myself contain account career those.\nGrowth production people administration. Too win blue three. Bring race decide view and."
+    },
+    "currency": [
+        "GNF",
+        "Guinean franc"
+    ]
+}

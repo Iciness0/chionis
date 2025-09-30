@@ -1,0 +1,25 @@
+{
+    "name": "Eric Garza",
+    "age": 42,
+    "address": {
+        "street": "Dawn Green",
+        "city": "Garciahaven",
+        "state": "Florida",
+        "zip": "10295"
+    },
+    "contact": {
+        "phone": "373.269.4190x499",
+        "servicePhone": "800770381"
+    },
+    "birthday": "1983-03-11",
+    "ip": "180.124.163.62",
+    "foo": "bar",
+    "profile": {
+        "about": "Character vote wonder long lot fall. Contain window imagine concern staff.",
+        "bio": "Later believe art design southern. Could by reality culture other. Three camera peace plant product tell. Discover couple back physical nor."
+    },
+    "currency": [
+        "SRD",
+        "Surinamese dollar"
+    ]
+}
