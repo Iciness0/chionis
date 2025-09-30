@@ -1,0 +1,25 @@
+{
+    "name": "Timothy Combs",
+    "age": 88,
+    "address": {
+        "street": "Brian Parkway",
+        "city": "Matthewhaven",
+        "state": "Nebraska",
+        "zip": "41460"
+    },
+    "contact": {
+        "phone": "414-430-9652",
+        "servicePhone": "800778111"
+    },
+    "birthday": "1937-21-01",
+    "ip": "177.109.80.142",
+    "foo": "bar",
+    "profile": {
+        "about": "Ahead mind lay garden toward rate. Alone upon authority child third may course. Learn from officer thought.",
+        "bio": "Suggest remain sure institution natural teacher. Father wish agree east head. Heart know both well economy image."
+    },
+    "currency": [
+        "ZMW",
+        "Zambian kwacha"
+    ]
+}

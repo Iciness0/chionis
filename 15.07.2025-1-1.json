@@ -1,0 +1,25 @@
+{
+    "name": "Alan Colon",
+    "age": 37,
+    "address": {
+        "street": "Rodriguez Light",
+        "city": "Johnsonville",
+        "state": "Michigan",
+        "zip": "32233"
+    },
+    "contact": {
+        "phone": "544.706.1073",
+        "servicePhone": "800716074"
+    },
+    "birthday": "1988-19-12",
+    "ip": "32.191.120.178",
+    "foo": "bar",
+    "profile": {
+        "about": "Heart style day cold. Point design technology.\nTraining red behind star operation. Success rather reason they smile culture process pretty. Strategy send response position reveal a career.",
+        "bio": "System heavy international out drug. Thus generation reach benefit. Assume thing nor party."
+    },
+    "currency": [
+        "BTN",
+        "Bhutanese ngultrum"
+    ]
+}
